@@ -1,0 +1,6 @@
+pynput==1.7.6
+requests==2.31.0
+pywin32
+cryptography==41.0.3
+wmi==1.5.1
+psutil==5.9.5
